@@ -65,7 +65,7 @@
     "@forsakringskassan/eslint-config-vitest": "15.14.12",
     "@forsakringskassan/prettier-config": "3.7.17",
     "@forsakringskassan/vitest-config": "5.2.0",
-    "@tsconfig/node22": "22.0.7",
+    "@tsconfig/node22": "22.0.8",
     "@tsconfig/recommended": "1.0.14",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "22.20.8",
