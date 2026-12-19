@@ -63,7 +63,7 @@
     "@forsakringskassan/eslint-config-typescript": "15.15.0",
     "@forsakringskassan/eslint-config-typescript-typeinfo": "15.15.0",
     "@forsakringskassan/eslint-config-vitest": "15.15.0",
-    "@forsakringskassan/prettier-config": "3.7.17",
+    "@forsakringskassan/prettier-config": "3.7.18",
     "@forsakringskassan/vitest-config": "5.2.0",
     "@tsconfig/node22": "22.0.8",
     "@tsconfig/recommended": "1.0.14",
